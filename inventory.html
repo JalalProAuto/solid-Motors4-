@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inventory | Solid Motors — Tampa, FL</title>
+  <meta name="description" content="Browse quality pre-owned cars, SUVs, and performance vehicles at Solid Motors in Tampa, FL." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="inventory">
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo-combo" aria-label="Solid Motors Home">
+        <img src="logo.png.jpg" onerror="this.onerror=null;this.src='logo.png';" alt="Solid Motors" />
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="inventory.html" class="nav-link active">Inventory</a>
+        <a href="contact.html" class="nav-link">About &amp; Contact</a>
+      </nav>
+
+      <div class="header-right-stack">
+        <div class="header-actions-group">
+          <a href="tel:4846554000" class="header-phone-pill" aria-label="Call Solid Motors at 484-655-4000">
+            <i class="fa-solid fa-phone"></i>
+            <span>484-655-4000</span>
+          </a>
+          <a href="sms:4846554000" class="header-icon-pill header-icon-sms" title="Text Us" aria-label="Text Solid Motors at 484-655-4000">
+            <i class="fa-solid fa-comment-sms"></i>
+          </a>
+          <a href="https://wa.me/14846554000" target="_blank" rel="noopener noreferrer" class="header-icon-pill header-icon-whatsapp" title="WhatsApp Us" aria-label="Chat on WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+          <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+        <a href="contact.html" class="header-address-sub">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>29 Success Ave, Tampa, FL 33803</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>Our Vehicle Inventory</h1>
+        <p>Every vehicle at Solid Motors undergoes a certified multi-point inspection and includes transparent, upfront pricing.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Search Toolbar -->
+        <div class="search-toolbar">
+          <div class="search-input-wrap">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input
+              type="text"
+              id="inventorySearch"
+              class="search-input"
+              placeholder="Search by make or model (e.g., BMW, Porsche, Mustang)..."
+              aria-label="Search inventory by make or model"
+            />
+          </div>
+          <div class="inventory-count" id="inventoryCount">Showing 0 vehicles</div>
+        </div>
+
+        <!-- Vehicle Grid -->
+        <div class="vehicle-grid" id="inventoryGrid">
+          <!-- Populated dynamically by js/app.js -->
+        </div>
+
+        <!-- Empty State -->
+        <div class="empty-state" id="emptyState" style="display: none;">
+          <i class="fa-solid fa-car-burst"></i>
+          <h3>No matching vehicles found</h3>
+          <p style="color: var(--text-muted); margin: 0.5rem 0 1.25rem;">
+            Try clearing your search or call us at <a href="tel:4846554000" style="color: var(--accent-red); font-weight: 600;">484-655-4000</a> to ask about incoming inventory.
+          </p>
+          <button type="button" class="btn btn-dark" id="clearSearchBtn">Show All Vehicles</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand-logo-combo" style="margin-bottom: 1rem;" aria-label="Solid Motors Home">
+            <img src="logo.png.jpg" onerror="this.onerror=null;this.src='logo.png';" alt="Solid Motors" />
+          </a>
+          <p style="font-size: 0.92rem; max-width: 340px;">
+            Tampa's trusted destination for hand-selected pre-owned luxury, performance, and everyday vehicles.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="inventory.html">Browse Inventory</a></li>
+            <li><a href="contact.html">About &amp; Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Visit or Call Us</h4>
+          <ul>
+            <li><i class="fa-solid fa-location-dot" style="color: var(--accent-red); margin-right: 0.45rem;"></i> 29 Success Ave, Tampa, FL 33803</li>
+            <li><i class="fa-solid fa-phone" style="color: var(--accent-red); margin-right: 0.45rem;"></i> <a href="tel:4846554000">484-655-4000</a></li>
+            <li><i class="fa-solid fa-clock" style="color: var(--accent-red); margin-right: 0.45rem;"></i> Mon–Sat: 9:00 AM – 7:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear"></span> Solid Motors. All rights reserved.</p>
+        <p>29 Success Ave, Tampa, FL 33803 &bull; <a href="tel:4846554000">484-655-4000</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>
