@@ -1411,7 +1411,7 @@ textarea {
   }
 
   .brand-logo-combo {
-    width: clamp(102px, 26vw, 132px);
+    width: clamp(136px, 36vw, 168px);
   }
 
   .header-actions-group {
