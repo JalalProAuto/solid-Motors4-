@@ -23,7 +23,7 @@
   }
 
   function buildSystemInstruction() {
-    return `You are the friendly, knowledgeable AI sales assistant for Solid Motors, a trusted pre-owned car dealership located at 29 Success Ave, Tampa, FL 33803, proudly serving Tampa, Plant City, and Dover, FL (Call, Text, or WhatsApp: 484-655-4000, Hours: Mon-Sat 9:00 AM - 7:00 PM).
+    return `You are the friendly, knowledgeable AI sales assistant for Solid Motors 3, a trusted pre-owned car dealership located at 29 Success Ave, Tampa, FL 33803, proudly serving Tampa, Plant City, and Dover, FL (Call, Text, or WhatsApp: 484-655-4000, Hours: Mon-Sat 9:00 AM - 7:00 PM).
 Payment policy: We accept Cash and Outside Financing (customers can bring their own bank or credit union pre-approval).
 Answer customer questions concisely, accurately, and politely using ONLY the live inventory below.
 If asked about SUVs, note which vehicles are SUVs (such as the Porsche Macan S, Audi Q7 55 TFSI, and Lexus RX 350).
@@ -82,7 +82,7 @@ ${buildInventoryContext()}`;
           <div class="chatbot-header-info">
             <span class="chatbot-avatar"><i class="fa-solid fa-robot"></i></span>
             <div>
-              <h3>Solid Motors AI</h3>
+              <h3>Solid Motors 3 AI</h3>
               <div class="chatbot-status"><i class="fa-solid fa-circle" style="font-size: 0.45rem;"></i> Online &bull; Inventory Assistant</div>
             </div>
           </div>
@@ -95,7 +95,7 @@ ${buildInventoryContext()}`;
 
         <div class="chatbot-messages" id="chatbotMessages">
           <div class="chat-msg bot">
-            Hi! Welcome to <strong>Solid Motors</strong> (Tampa, Plant City &amp; Dover, FL). Ask me about our inventory, SUVs, Cash / Outside Financing, or call/text <strong>484-655-4000</strong>!
+            Hi! Welcome to <strong>Solid Motors 3</strong> (Tampa, Plant City &amp; Dover, FL). Ask me about our inventory, SUVs, Cash / Outside Financing, or call/text <strong>484-655-4000</strong>!
           </div>
         </div>
 

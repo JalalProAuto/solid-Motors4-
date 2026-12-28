@@ -174,7 +174,7 @@
       INVENTORY_DATA.find((v) => v.id === vehicleId) || INVENTORY_DATA[0];
 
     const fullTitle = `${vehicle.year} ${vehicle.make} ${vehicle.model}`;
-    document.title = `${fullTitle} | Solid Motors`;
+    document.title = `${fullTitle} | Solid Motors 3`;
 
     const breadcrumbTitle = document.getElementById("breadcrumbTitle");
     const heading = document.getElementById("vehicleHeading");
@@ -319,7 +319,7 @@
       contactForm.addEventListener("submit", (e) => {
         e.preventDefault();
         const name = document.getElementById("contactName").value.trim();
-        contactFeedback.textContent = `Thanks for reaching out, ${name}! A Solid Motors specialist will respond shortly, or call us anytime at 484-655-4000.`;
+        contactFeedback.textContent = `Thanks for reaching out, ${name}! A Solid Motors 3 specialist will respond shortly, or call us anytime at 484-655-4000.`;
         contactFeedback.classList.add("visible");
         contactForm.reset();
       });
